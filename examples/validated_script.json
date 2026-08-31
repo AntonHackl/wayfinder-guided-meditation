@@ -1,0 +1,25 @@
+{
+  "title": "Open monitoring example",
+  "technique": "open_monitoring",
+  "duration_target_seconds": 240,
+  "guidance_level": "medium",
+  "segments": [
+    {
+      "section": "opening",
+      "text": "Settle into a position that feels workable. You may notice the tension you brought to this exercise without needing an answer.",
+      "pause_seconds": 8
+    },
+    {
+      "section": "practice",
+      "text": "Begin with the sound around you, then widen awareness to each sensation in the body, thoughts, and feelings. Observe these experiences as they arise and pass, without treating any thought as a problem that needs a response.",
+      "pause_seconds": 60
+    },
+    {
+      "section": "closing",
+      "text": "As you finish, notice what is present. You may open your eyes, return your attention to the room, or stop at any time.",
+      "pause_seconds": 8
+    }
+  ],
+  "personalization_used": ["reflection"],
+  "personalization_explanation": "The opening acknowledges that the participant brought a tension to the exercise without interpreting it."
+}

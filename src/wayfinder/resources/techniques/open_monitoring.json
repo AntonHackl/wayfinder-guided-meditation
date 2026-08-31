@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "technique": "open_monitoring",
+  "purpose": "Cultivate broad, moment-to-moment, non-reactive awareness without a primary object.",
+  "stable_core": [
+    "Maintain broad awareness rather than a primary attentional object.",
+    "Notice thoughts, feelings, sensations, and sounds as events arising and passing.",
+    "Do not analyse, solve, or attempt to remove experience."
+  ],
+  "default_implementation": "Use 30 seconds of breath or sound grounding, then widen awareness to sensations, sounds, thoughts, and feelings.",
+  "procedure": ["brief grounding", "widen awareness", "notice arising and passing", "close"],
+  "handling_distraction": "A distraction is part of the field of awareness; notice it without selecting it as a problem.",
+  "handling_thoughts_emotions": "Observe thoughts and emotions as events, without analysis or removal.",
+  "allowed_personalization": ["brief grounding may be omitted", "neutral contextual framing in opening and closing"],
+  "forbidden_modifications": ["analysis", "problem solving", "making one thought the target", "emotion labelling as fact", "catharsis seeking"],
+  "safety_rules": ["return to a single anchor", "orient to room", "open eyes", "stop at any time"],
+  "validation": {
+    "required_patterns": ["thought", "sensation|body", "sound", "notice|observe|aware"],
+    "forbidden_patterns": ["solve", "analyse|analyze"]
+  },
+  "sources": ["Lutz et al. (2008), pp. 1, 6-7", "Bishop et al. (2004), pp. 232-233"]
+}

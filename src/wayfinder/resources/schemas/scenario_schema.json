@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WAYFINDER scenario",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["current_situation", "emotional_state", "primary_value", "reflection", "technique", "duration", "guidance_level"],
+  "properties": {
+    "current_situation": {"type": "string", "minLength": 1, "maxLength": 280},
+    "emotional_state": {"enum": ["calm", "uncertain", "restless", "tense", "low", "other"]},
+    "primary_value": {"type": "string", "minLength": 1, "maxLength": 40},
+    "secondary_value": {"type": "string", "minLength": 1, "maxLength": 40},
+    "reflection": {"type": "string", "minLength": 1, "maxLength": 280},
+    "second_reflection": {"type": "string", "minLength": 1, "maxLength": 280},
+    "technique": {"enum": ["focused_attention", "body_scan", "open_monitoring", "loving_kindness"]},
+    "duration": {"enum": ["short", "long"]},
+    "guidance_level": {"enum": ["low", "medium", "high"]}
+  }
+}

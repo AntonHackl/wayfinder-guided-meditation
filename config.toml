@@ -1,0 +1,29 @@
+[llm]
+model_id = "Qwen/Qwen3-32B"
+revision = "1aecd22f7ae87d957e541aaf933345c33d8a3a26"
+base_url = "http://127.0.0.1:8000/v1"
+api_key = "local"
+dtype = "bfloat16"
+max_model_len = 8192
+gpu_memory_utilization = 0.92
+max_num_seqs = 1
+# The default server launcher shards bf16 Qwen3-32B across two A40 GPUs.
+tensor_parallel_size = 2
+temperature = 0.20
+top_p = 0.90
+max_tokens = 2048
+enable_thinking = false
+
+[generation]
+max_regenerations = 5
+
+[paths]
+hf_cache_dir = ".cache/huggingface"
+
+[tts]
+voice = "af_heart"
+language_code = "a"
+speed = 1.0
+pause_scale = 0.70
+music_volume = 0.12
+music_tail_seconds = 3.0

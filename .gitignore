@@ -1,0 +1,9 @@
+.cache/
+runs/
+sample_music/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/

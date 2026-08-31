@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WAYFINDER generated meditation script",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "technique", "duration_target_seconds", "guidance_level", "segments", "personalization_used", "personalization_explanation"],
+  "properties": {
+    "title": {"type": "string", "minLength": 1, "maxLength": 120},
+    "technique": {"enum": ["focused_attention", "body_scan", "open_monitoring", "loving_kindness"]},
+    "duration_target_seconds": {"enum": [240, 480]},
+    "guidance_level": {"enum": ["low", "medium", "high"]},
+    "segments": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 40,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["section", "text", "pause_seconds"],
+        "properties": {
+          "section": {"enum": ["opening", "practice", "closing"]},
+          "text": {"type": "string", "minLength": 1, "maxLength": 1600},
+          "pause_seconds": {"type": "integer", "minimum": 2, "maximum": 60}
+        }
+      }
+    },
+    "personalization_used": {"type": "array", "maxItems": 6, "items": {"type": "string"}},
+    "personalization_explanation": {"type": "string", "minLength": 1, "maxLength": 400}
+  }
+}

@@ -1,0 +1,12 @@
+name: wayfinder-mvp
+channels:
+  - conda-forge
+dependencies:
+  # Kokoro 0.9.x declares Python <3.13.  Python 3.12 also has broad
+  # compatibility with vLLM and its CUDA/PyTorch dependencies.
+  - python=3.12
+  - pip
+  - ffmpeg
+  - pip:
+      - vllm>=0.8.5
+      - -e .[tts]

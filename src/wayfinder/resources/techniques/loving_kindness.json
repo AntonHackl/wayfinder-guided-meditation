@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "technique": "loving_kindness",
+  "purpose": "Cultivate benevolent intention toward oneself or another selected target.",
+  "stable_core": [
+    "Direct benevolent intentions or phrases toward at least one target.",
+    "Do not require a positive emotion or a particular response."
+  ],
+  "default_implementation": "Begin with self only and use goodwill phrases such as 'May I be safe' or 'May I meet this moment with kindness.'",
+  "procedure": ["settle", "choose target", "repeat benevolent phrases", "close"],
+  "handling_distraction": "Notice distraction gently and return to the chosen phrase or recipient.",
+  "handling_thoughts_emotions": "Acknowledge whatever is present; warmth is welcome but not required.",
+  "allowed_personalization": ["recipient order", "recipient count", "goodwill phrases", "neutral values-based framing"],
+  "forbidden_modifications": ["requiring forgiveness", "requiring a difficult-person focus", "imagined reconciliation", "requiring positive emotion"],
+  "safety_rules": ["self only is always allowed", "skip a recipient", "open eyes", "stop at any time"],
+  "validation": {
+    "required_patterns": ["may (i|you|they|we) |wishing", "kindness|well|safe|ease"],
+    "forbidden_patterns": ["must feel", "force yourself to forgive", "forgive them now"]
+  },
+  "sources": ["Zeng et al. (2015), p. 1", "Bishop et al. (2004), pp. 232-233"]
+}

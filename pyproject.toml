@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wayfinder-mvp"
+version = "0.1.0"
+description = "Local, constrained AI-guided meditation CLI MVP"
+# Kokoro is the optional local TTS backend and currently supports Python 3.10–3.12.
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "openai>=1.70.0",
+  "pydantic>=2.10.0",
+]
+
+[project.optional-dependencies]
+tts = [
+  "kokoro>=0.9.4",
+  "numpy>=1.26.0",
+  "soundfile>=0.12.1",
+]
+
+[project.scripts]
+wayfinder = "wayfinder.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.package-data]
+wayfinder = ["resources/**/*.json", "resources/**/*.md"]

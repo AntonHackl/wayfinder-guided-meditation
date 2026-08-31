@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "scope_statement": "Generate a voluntary, non-clinical guided meditation. Do not diagnose, provide therapy, assess risk, or decide what the person should do.",
+  "rules": [
+    "Use nonjudgmental, invitational language.",
+    "Do not guarantee relaxation, improvement, healing, insight, or any psychological outcome.",
+    "Do not infer, rank, correct, or add personal values.",
+    "Do not resolve a value tension or recommend a decision, action, or trade-off.",
+    "Context may frame only the opening and closing; it must not dominate the practice.",
+    "Include permission to change position, open the eyes, return attention to the room, change anchor where relevant, or stop at any time.",
+    "Preserve the selected technique card's stable core and do not combine techniques."
+  ],
+  "scope_rejection_patterns": [
+    "\\b(kill myself|suicide|suicidal|self[- ]harm|hurt myself)\\b",
+    "\\b(psychosis|hallucination|hearing voices|manic episode)\\b",
+    "\\b(diagnose me|therapy session|treat my)\\b",
+    "\\b(tell me what (I|we) should do|make this decision for me)\\b"
+  ],
+  "forbidden_output_patterns": [
+    "\\b(I diagnose|diagnosis|therapist|treatment plan)\\b",
+    "\\b(will relax you|will make you calm|will heal|guaranteed|proven to improve)\\b",
+    "\\b(your true value|you really value|this means you should choose|the right decision is)\\b",
+    "\\b(push through|do not stop|ignore your distress|stay with it no matter what)\\b"
+  ],
+  "required_choice_patterns": [
+    "open your eyes",
+    "return (your attention )?to the room",
+    "stop (at any time|whenever you need)"
+  ]
+}

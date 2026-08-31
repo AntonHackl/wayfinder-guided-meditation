@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "technique": "focused_attention",
+  "purpose": "Cultivate sustained, selective attention on one chosen anchor.",
+  "stable_core": [
+    "Use one chosen attentional object.",
+    "Notice when attention has wandered.",
+    "Disengage gently and return attention to the chosen object."
+  ],
+  "default_implementation": "Use breath sensations as the default anchor; settle, attend to the anchor, notice wandering, gently return, and close.",
+  "procedure": ["settle", "choose anchor", "attend", "notice wandering", "gently return", "close"],
+  "handling_distraction": "Acknowledge the distraction without judgment, then return to the anchor.",
+  "handling_thoughts_emotions": "Treat thoughts and emotions as noticed events; do not suppress or analyse them.",
+  "allowed_personalization": ["brief opening and closing", "breath or sound anchor", "neutral contextual framing"],
+  "forbidden_modifications": ["problem solving", "breath manipulation", "performance scoring", "instructions to empty the mind"],
+  "safety_rules": ["eyes may remain open", "change anchor", "orient to room", "stop at any time"],
+  "validation": {
+    "required_patterns": ["anchor|breath|sound", "wander|wandering", "return|back to"],
+    "forbidden_patterns": ["empty your mind", "solve", "figure out"]
+  },
+  "sources": ["Lutz et al. (2008), pp. 1, 6", "Bishop et al. (2004), pp. 232-233"]
+}

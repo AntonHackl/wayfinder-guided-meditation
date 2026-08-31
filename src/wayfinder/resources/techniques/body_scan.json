@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "technique": "body_scan",
+  "purpose": "Cultivate curious awareness of present bodily sensations.",
+  "stable_core": [
+    "Move attention systematically through multiple bodily regions.",
+    "Observe sensations as present, absent, or neutral without trying to alter them."
+  ],
+  "default_implementation": "Move attention from feet to legs, torso, arms, face, and whole body.",
+  "procedure": ["settle", "scan multiple regions", "whole-body awareness", "close"],
+  "handling_distraction": "Gently notice distraction and return to the current body region.",
+  "handling_thoughts_emotions": "Notice thoughts and emotions without judgement; return to present sensations.",
+  "allowed_personalization": ["starting region", "region order", "seated or lying posture", "brief neutral contextual framing"],
+  "forbidden_modifications": ["diagnosis", "forced relaxation", "muscle tensing", "claiming sensations reveal values"],
+  "safety_rules": ["skip any region", "open eyes", "change position", "orient to room", "stop at any time"],
+  "validation": {
+    "body_regions": ["feet|toes", "leg|calf|knee", "torso|belly|abdomen|chest", "arm|hand|shoulder", "face|jaw|forehead"],
+    "minimum_regions": 4,
+    "forbidden_patterns": ["tense your muscles", "release all tension", "diagnos"]
+  },
+  "sources": ["Fischer et al. (2017), p. 5", "Bishop et al. (2004), pp. 232-233"]
+}

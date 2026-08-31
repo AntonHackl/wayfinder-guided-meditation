@@ -1,0 +1,67 @@
+{
+  "title": "Making Room for an Open Question",
+  "technique": "open_monitoring",
+  "duration_target_seconds": 480,
+  "guidance_level": "high",
+  "segments": [
+    {
+      "section": "opening",
+      "text": "Welcome. You are choosing to spend a few minutes with an open question about how to move forward, and with the pull between autonomy and security. You have named a wish to notice this without forcing a conclusion. There is nothing to decide during this practice. Let the words be an invitation, and take only what is useful. You may change position, open your eyes, return your attention to the room, or stop at any time. Find a posture that feels workable for now.",
+      "pause_seconds": 13
+    },
+    {
+      "section": "practice",
+      "text": "Begin by noticing the support beneath you. Feel the contact of your feet, legs, or back with the surface that holds you. Let your breathing happen in its own way. There is no particular rhythm to create. For a few moments, rest with one breath at a time, or with a nearby sound. When attention moves elsewhere, simply notice that it has moved, and gently include that too.",
+      "pause_seconds": 13
+    },
+    {
+      "section": "practice",
+      "text": "Now allow awareness to widen. Include sensations in the body: pressure, warmth, coolness, movement, stillness, or perhaps very little that is distinct. There is no need to search for a special sensation. Notice what is already here. If a sensation changes, notice the changing. If it stays the same, notice that as well. Let the body be part of a larger field of awareness.",
+      "pause_seconds": 13
+    },
+    {
+      "section": "practice",
+      "text": "Include sounds as they come and go. A sound may be close or far away, steady or brief. You do not need to follow it. Let it arrive in awareness and fade when it fades. Between sounds there may be quiet, or another sound may appear. Notice the hearing itself, without needing to name what you hear or decide whether it belongs in the practice.",
+      "pause_seconds": 13
+    },
+    {
+      "section": "practice",
+      "text": "Thoughts may be present too. Perhaps a phrase, an image, a memory, a plan, or a question appears. Thoughts connected with autonomy or security may arise. See whether each can be known simply as a thought: something arising in the mind, staying for a moment, and passing or changing. You do not have to push a thought away, agree with it, or follow its next step. When you notice that you have been carried along, that noticing is already part of awareness.",
+      "pause_seconds": 13
+    },
+    {
+      "section": "practice",
+      "text": "Feelings may also be here: uncertainty, interest, impatience, ease, tension, or something not easily named. If the pull between autonomy and security is present, notice how it is appearing right now: perhaps as words, images, body sensations, or feeling. Let it have room without requiring it to become clearer or different. Notice how experience may shift, and how other sounds, thoughts, and sensations continue alongside it. No single experience needs to take over the whole field.",
+      "pause_seconds": 13
+    },
+    {
+      "section": "practice",
+      "text": "If attention narrows around one thought or feeling, you might acknowledge it quietly: here is thinking, here is feeling, here is a sensation. Then widen again to include the breath, the body, sounds, and the space around you. Nothing has gone wrong when attention narrows. The movement from narrowing to widening can itself be noticed with patience and curiosity.",
+      "pause_seconds": 13
+    },
+    {
+      "section": "practice",
+      "text": "For the next few moments, rest in this broad awareness. Notice whatever is most apparent, and also notice that experience changes on its own. A sound begins and ends. A sensation shifts. A thought gives way to another thought, or to a pause. If you prefer a little steadiness, let the breath or a sound remain lightly available while everything else is allowed to come and go.",
+      "pause_seconds": 13
+    },
+    {
+      "section": "practice",
+      "text": "Continue in the same way. There is no need to reach a particular state. You may be aware of comfort or discomfort, clarity or distraction, fullness or emptiness. Each can be included. If you need more orientation, feel the contact beneath you, notice one sound in the room, and then allow awareness to open again. The practice is simply to notice, with as much gentleness as is available.",
+      "pause_seconds": 13
+    },
+    {
+      "section": "closing",
+      "text": "As the practice comes to a close, sense the room around you again. Notice the support beneath you and any sounds that are present. The question you brought, and the pull between autonomy and security, can remain open; you do not need to settle it here. You may simply recognize anything you noticed about being with an unfinished question. When you are ready, open your eyes if they were closed, return your attention to the room, and continue in your own time.",
+      "pause_seconds": 13
+    }
+  ],
+  "personalization_used": [
+    "current_situation",
+    "emotional_state",
+    "primary_value",
+    "secondary_value",
+    "reflection",
+    "second_reflection"
+  ],
+  "personalization_explanation": "The supplied situation, uncertainty, values, and reflections frame the exercise as an unresolved question. The practice retains open monitoring and does not interpret the material or direct a decision."
+}

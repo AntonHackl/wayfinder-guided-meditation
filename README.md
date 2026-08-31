@@ -67,6 +67,10 @@ wayfinder validate --script examples/validated_script.json
 
 To validate a generated script, replace that path with `runs/example/script.json`.
 
+## Included example meditation
+
+The [`example_meditation/`](example_meditation/) directory contains a complete generated example: its input [`scenario.json`](example_meditation/scenario.json), resulting [`script.json`](example_meditation/script.json), and synthesized [`meditation.wav`](example_meditation/meditation.wav). It demonstrates a long, high-guidance open-monitoring meditation.
+
 ## Optional background music
 
 Text-to-speech works without music. To mix a background track into generated audio, create `sample_music/` in the repository root and add one or more MP3 files. The generator selects one track at random. This directory is intentionally ignored by Git so that users can supply only audio they are permitted to use.
